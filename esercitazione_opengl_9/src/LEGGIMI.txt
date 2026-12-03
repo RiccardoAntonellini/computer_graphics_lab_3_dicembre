@@ -1,0 +1,2 @@
+Cartella per i file sorgente C++ (.cpp).
+Puoi eliminare questo promemoria dopo avere aggiunto i file.
