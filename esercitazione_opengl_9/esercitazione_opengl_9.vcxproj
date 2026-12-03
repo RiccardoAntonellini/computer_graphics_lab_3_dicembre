@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|x64">
@@ -18,7 +18,7 @@
     <ProjectName>esercitazione_opengl_9</ProjectName>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
-  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props"/>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
@@ -32,14 +32,14 @@
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
-  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props"/>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform"/>
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform"/>
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
-  <PropertyGroup Label="UserMacros"/>
+  <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <OutDir>$(ProjectDir)bin\$(Configuration)\</OutDir>
     <IntDir>$(ProjectDir)obj\$(Configuration)\</IntDir>
@@ -85,21 +85,62 @@
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
-    </ItemGroup>
-  <ItemGroup>
-    </ItemGroup>
-  <ItemGroup>
-    </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="dependencies_GL_GLFW\glad.c"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui.cpp"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_draw.cpp"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_tables.cpp"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_widgets.cpp"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_impl_glfw.cpp"/>
-    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_impl_opengl3.cpp"/>
+    <ClInclude Include="include\Camera.h" />
+    <ClInclude Include="include\GeneraAmbiente.h" />
+    <ClInclude Include="include\Geometry.h" />
+    <ClInclude Include="include\GuiLayer.h" />
+    <ClInclude Include="include\Input.h" />
+    <ClInclude Include="include\InputController.h" />
+    <ClInclude Include="include\Material.h" />
+    <ClInclude Include="include\MeshData.h" />
+    <ClInclude Include="include\ObjLoader.h" />
+    <ClInclude Include="include\Picker.h" />
+    <ClInclude Include="include\Renderer.h" />
+    <ClInclude Include="include\Scene.h" />
+    <ClInclude Include="include\Shader.h" />
+    <ClInclude Include="include\ShaderMaker.h" />
+    <ClInclude Include="include\ShapeGenerator.h" />
+    <ClInclude Include="include\Skybox.h" />
+    <ClInclude Include="include\Texture2D.h" />
+    <ClInclude Include="include\TextureLibrary.h" />
+    <ClInclude Include="include\ViewportManager.h" />
   </ItemGroup>
-  <ItemGroup><None Include="src\LEGGIMI.txt"/><None Include="include\LEGGIMI.txt"/></ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dependencies_GL_GLFW\glad.c" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui.cpp" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_draw.cpp" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_tables.cpp" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_impl_glfw.cpp" />
+    <ClCompile Include="dependencies_GL_GLFW\ImGui\imgui_impl_opengl3.cpp" />
+    <ClCompile Include="src\Camera.cpp" />
+    <ClCompile Include="src\GeneraAmbiente.cpp" />
+    <ClCompile Include="src\Geometry.cpp" />
+    <ClCompile Include="src\GuiLayer.cpp" />
+    <ClCompile Include="src\Input.cpp" />
+    <ClCompile Include="src\InputController.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\ObjLoader.cpp" />
+    <ClCompile Include="src\Picker.cpp" />
+    <ClCompile Include="src\Renderer.cpp" />
+    <ClCompile Include="src\Scene.cpp" />
+    <ClCompile Include="src\Shader.cpp" />
+    <ClCompile Include="src\ShaderMaker.cpp" />
+    <ClCompile Include="src\ShapeGenerator.cpp" />
+    <ClCompile Include="src\stb_impl.cpp" />
+    <ClCompile Include="src\Texture2D.cpp" />
+    <ClCompile Include="src\TextureLibrary.cpp" />
+    <ClCompile Include="src\ViewportManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="src\LEGGIMI.txt" />
+    <None Include="include\LEGGIMI.txt" />
+  </ItemGroup>
   <ItemGroup Label="BundledDependencies">
     <None Include="dependencies_GL_GLFW\ImGui\imconfig.h" />
     <None Include="dependencies_GL_GLFW\ImGui\imgui.h" />
@@ -214,5 +255,12 @@
     <None Include="dependencies_GL_GLFW\lib\assimp-vc142-mtd.lib" />
     <None Include="dependencies_GL_GLFW\lib\glfw3.lib" />
   </ItemGroup>
-<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets"/>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="packages\glm.1.0.3\build\native\glm.targets" Condition="Exists('packages\glm.1.0.3\build\native\glm.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Questo progetto fa riferimento a uno o più pacchetti NuGet che non sono presenti in questo computer. Usare lo strumento di ripristino dei pacchetti NuGet per scaricarli. Per altre informazioni, vedere http://go.microsoft.com/fwlink/?LinkID=322105. Il file mancante è {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\glm.1.0.3\build\native\glm.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\glm.1.0.3\build\native\glm.targets'))" />
+  </Target>
 </Project>

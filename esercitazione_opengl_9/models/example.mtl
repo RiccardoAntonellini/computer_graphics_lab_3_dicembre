@@ -1,0 +1,10 @@
+newmtl checker
+Kd 1.0 1.0 1.0
+Ks 0.6 0.6 0.6
+Ns 48.0
+map_Kd checker.png
+
+newmtl red
+Kd 0.85 0.15 0.12
+Ks 0.3 0.3 0.3
+Ns 20.0

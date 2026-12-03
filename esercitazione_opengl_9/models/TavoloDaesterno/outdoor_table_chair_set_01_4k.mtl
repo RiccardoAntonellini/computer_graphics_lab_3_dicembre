@@ -1,0 +1,26 @@
+# Blender 5.2.1 LTS MTL File: 'outdoor_table_chair_set_01_4k.blend'
+# www.blender.org
+
+newmtl outdoor_table_chair_set_01_chair
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/outdoor_table_chair_set_01_chair_diff_4k.png
+map_Ns textures/outdoor_table_chair_set_01_chair_rough_4k.png
+map_refl textures/outdoor_table_chair_set_01_chair_metal_4k.png
+map_Bump -bm 1.000000 textures/outdoor_table_chair_set_01_chair_nor_gl_4k.png
+
+newmtl outdoor_table_chair_set_01_table
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/outdoor_table_chair_set_01_table_diff_4k.png
+map_Ns textures/outdoor_table_chair_set_01_table_rough_4k.png
+map_refl textures/outdoor_table_chair_set_01_table_metal_4k.png
+map_Bump -bm 1.000000 textures/outdoor_table_chair_set_01_table_nor_gl_4k.png
